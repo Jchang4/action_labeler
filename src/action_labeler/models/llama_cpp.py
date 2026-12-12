@@ -27,7 +27,7 @@ class LlamaCpp(BaseModel):
         top_p: float = 0.8,
         top_k: int = 20,
         min_p: float = 0.0,
-        presence_penalty: float = 1.5,
+        presence_penalty: float = 0.0,
         frequency_penalty: float = 0.0,
         repeat_penalty: float = 1.0,
         seed: int = -1,
